@@ -1,0 +1,18 @@
+# Core TUI Framework
+textual>=0.47.0
+rich>=13.7.0
+prompt-toolkit>=3.0.43
+
+# System Monitoring
+psutil>=5.9.8
+
+# AI Integration (Optional - choose one or both)
+openai>=1.12.0
+ollama>=0.1.6
+
+# Data Storage & Configuration
+pydantic>=2.6.0
+pydantic-settings>=2.1.0
+
+# Utilities
+python-dotenv>=1.0.0

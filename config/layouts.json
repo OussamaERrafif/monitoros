@@ -1,0 +1,27 @@
+{
+  "default": {
+    "panes": ["cpu", "processes", "network"],
+    "refresh_rate": 1.0,
+    "theme": "dark"
+  }
+}
+{
+  "default": {
+    "panes": ["cpu", "memory", "processes", "network"],
+    "refresh_rate": 1.0,
+    "theme": "dark",
+    "show_graphs": true
+  },
+  "minimal": {
+    "panes": ["cpu", "memory"],
+    "refresh_rate": 2.0,
+    "theme": "light",
+    "show_graphs": false
+  },
+  "developer": {
+    "panes": ["cpu", "memory", "processes", "network", "disk"],
+    "refresh_rate": 0.5,
+    "theme": "dark",
+    "show_graphs": true
+  }
+}
